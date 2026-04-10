@@ -1,0 +1,28 @@
+{
+  "name": "engineering-excellence",
+  "display_name": "Engineering Excellence",
+  "description": "4 mentes de engenharia: Kent Beck (TDD/XP), Mitchell Hashimoto (infraestrutura), Guillermo Rauch (DX/Next.js), Andrej Karpathy (IA/ML). Use when: decisões de arquitetura, qualidade de código, infraest",
+  "version": "1.0.0",
+  "author": "vinicius-caetano",
+  "license": "MIT",
+  "source": {
+    "type": "github",
+    "owner": "myclaude-sh",
+    "repo": "engineering-excellence"
+  },
+  "install": {
+    "type": "squad",
+    "entry": "SQUAD.md"
+  },
+  "tags": [
+    "engineering",
+    "TDD",
+    "infrastructure",
+    "DX",
+    "AI",
+    "ML",
+    "software-craftsmanship"
+  ],
+  "marketplace_url": "https://myclaude.sh/p/engineering-excellence",
+  "price": 199
+}

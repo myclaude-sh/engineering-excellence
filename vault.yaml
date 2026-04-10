@@ -1,0 +1,15 @@
+name: engineering-excellence
+version: 1.0.0
+type: squad
+description: "4 mentes de engenharia: Kent Beck (TDD/XP), Mitchell Hashimoto (infraestrutura), Guillermo Rauch (DX/Next.js), Andrej Karpathy (IA/ML). Use when: decisões de arquitetura, qualidade de código, infraestrutura, DX ou IA aplicada."
+price: 199
+license: MIT
+entry: SQUAD.md
+tags:
+  - engineering
+  - TDD
+  - infrastructure
+  - DX
+  - AI
+  - ML
+  - software-craftsmanship
